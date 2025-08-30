@@ -1,0 +1,61 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Styling Of Navbar ===== */
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+.nav-link {
+  transition: color 0.3s ease;
+}
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* ===== Styling Of Hero Section ===== */
+
+video{
+  object-fit: cover;
+  object-position: center 10%;
+  filter: brightness(0.85) contrast(1.1);
+  z-index:1;
+}
+.hero-overlay{
+  background: rgba(0,0,0,0.25);
+  z-index:2;
+}
+.hero-content h1{
+  letter-spacing:1px;
+}
+.hero-content p ,.hero-content a{
+  letter-spacing:0.5px;
+}
+
+/* ===== Styling of footer ==== */
+.social-btn {
+  width: 45px;
+  height: 45px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  text-decoration: none;
+}
+
+.social-btn:hover {
+  transform: scale(1.2);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+}
+
+
+.social-btn.facebook { background: #3b5998; }
+.social-btn.twitter { background: #1da1f2; }
+.social-btn.instagram { 
+  background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+}
+.social-btn.youtube { background: #ff0000; }
+
+
